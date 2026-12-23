@@ -1426,18 +1426,6 @@ document.addEventListener('DOMContentLoaded', () => {
                     );
                 }
             });
-
-        const notice = $('recommendation-notice');
-
-        if (plate.type === 'recommendation') {
-            notice.textContent =
-                plate.mode === 'keep'
-                    ? 'Recomendación aplicada. Puedes cambiar las cantidades de los adicionales debajo.'
-                    : 'Recomendación personalizada. Tus cambios se aplican únicamente a este plato.';
-        } else {
-            notice.textContent =
-                'Puedes elegir una recomendación o agregar adicionales manualmente.';
-        }
     }
 
     /*
